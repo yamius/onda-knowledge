@@ -62,6 +62,7 @@ This file follows the llms.txt convention (https://llmstxt.org/) so AI search an
   - [Resting Respiratory Rate: What It Reflects and How It's Measured](https://onda-life.com/science/measurements/respiratory-rate): Respiratory rate is how many breaths you take per minute at rest. How it is measured, what moves it, and why your own night-time trend beats one reading.
   - [Resting Heart Rate: What It Reflects and How It's Measured](https://onda-life.com/science/measurements/resting-heart-rate): Resting heart rate is your lowest heart rate at rest. How it is measured, what normal means, what moves it, and why your own trend beats a single number.
   - [Acute Stress and HRV: What Happens and How You Recover](https://onda-life.com/science/mechanisms/acute-stress-and-hrv): How exams, interviews and laboratory stress tests change heart rate variability, how recovery works, and what wearable stress scores can and cannot tell.
+  - [ADHD and HRV: Resting, Task-Related and Medication Evidence](https://onda-life.com/science/mechanisms/adhd-and-hrv): What meta-analyses show about resting and task-related HRV in ADHD, adult autonomic findings and methylphenidate—and why HRV cannot diagnose ADHD.
   - [Air Pollution, Heat, Noise and HRV: What the Research Shows](https://onda-life.com/science/mechanisms/air-pollution-noise-and-hrv): How fine-particle air pollution, heat and noise relate to heart rate variability in research, how small the effects are, and what respirator trials found.
   - [Alcohol and HRV: What a Drink Does to Your Night](https://onda-life.com/science/mechanisms/alcohol-and-hrv): Why night-time HRV falls and resting heart rate rises after drinking, how dose and timing matter, and what research does not yet know about alcohol.
   - [Altitude and HRV: What Changes and What It Cannot Predict](https://onda-life.com/science/mechanisms/altitude-and-hrv): How high altitude changes heart rate variability, whether HRV can predict altitude sickness, and why symptoms, not a watch, decide when to descend.
@@ -562,6 +563,7 @@ Evidence summaries on psychological topics such as anxiety: what systematic revi
 - [Loneliness: what it is and what the evidence says](https://onda-life.com/science/psychology/loneliness): Loneliness is common and linked to depression and mortality risk. This review covers what studies show about interventions that help, and their limits.
 - [Mindfulness: what the evidence says](https://onda-life.com/science/psychology/mindfulness): Mindfulness programmes show modest average benefits for stress, anxiety and depression versus waitlist controls and match some active treatments.
 - [Motivation and habits: what actually helps behaviour change](https://onda-life.com/science/psychology/motivation-habits): How long habits really take to form, why good intentions often fail, and what if-then plans, planning and autonomous motivation show in meta-analyses.
+- [Parasocial relationships: are one-sided online bonds healthy?](https://onda-life.com/science/psychology/parasocial-relationships): Parasocial bonds can offer comfort and shape attitudes, but effects vary. Learn what research says about well-being, loneliness and unhealthy patterns.
 - [Perfectionism: why it hurts and what helps](https://onda-life.com/science/psychology/perfectionism): Perfectionism can involve high standards, fear of mistakes, and pressure to appear flawless. This review explains risks, limits, and CBT evidence.
 - [Positive psychology interventions: what the evidence shows](https://onda-life.com/science/psychology/positive-psychology): Gratitude journaling and similar positive psychology exercises raise self-reported well-being more than doing nothing, but pooled effects are small.
 - [Procrastination: what it is and what the evidence says](https://onda-life.com/science/psychology/procrastination): Procrastination is delay despite the cost. This review of meta-analyses and randomised trials covers its links to mood, health and sleep, and what helps.
@@ -6729,6 +6731,17 @@ Description: In September 2026 Apple split Apple Watch HRV into Recovery HRV and
 
 ---
 
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| What changed in September 2026? | Series 12 and Ultra 4 on watchOS 27 sample HRV about every 5 minutes and report two HRV numbers |
+| Recovery HRV | For day-to-day stress and recovery; Overnight Vitals compares it with your personal baseline |
+| Overall HRV | A broader view, for general and cardiovascular-health context |
+| Why don't they match? | Two different calculations from the same heartbeats; neither is wrong |
+| Which formula does each use? | Apple has not published it |
+| What changed in HealthKit? | An RMSSD data type was added alongside SDNN |
+
 ## Section 1: What Apple actually changed
 
 The Series 12 and Ultra 4, announced in September 2026, ship with a new **Health Sensing System** — new optical and electrical heart sensors — and three things changed at once (Apple Newsroom, September 2026):
@@ -6915,6 +6928,17 @@ Description: Box breathing is the 4-4-4-4 technique used by Navy SEALs to stay c
 
 ---
 
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| The pattern | Inhale 4, hold 4, exhale 4, hold 4 |
+| How it works | Slows breathing toward about six breaths per minute, shifting you out of fight-or-flight |
+| Best for | Steady focus under pressure, without making you sleepy |
+| Box or 4-7-8? | 4-7-8 is the stronger off-switch for sleep |
+| Fastest everyday calm | A longer exhale than inhale (for example 4-6) |
+| If you feel light-headed | Shorten the counts |
+
 ## Section 1: How does box breathing work?
 
 Box breathing works by slowing your breath toward about six breaths per minute, which shifts you out of fight-or-flight. You can't consciously command your heart rate or your stress chemistry — but breathing is the one autonomic function you *can* drive manually, and it back-propagates to the rest of the system. Slow, paced breathing at around six breaths per minute shifts the balance toward the [parasympathetic](/glossary/parasympathetic-nervous-system) ("rest-and-digest") branch, raises [heart-rate variability](/glossary/heart-rate-variability) and lowers arousal (Zaccaro 2018; Lehrer & Gevirtz 2014).
@@ -7017,6 +7041,16 @@ Description: Evidence-based vagus nerve exercises to shift out of fight-or-fligh
 > "The vagus nerve is the main cable of your [parasympathetic](/glossary/parasympathetic-nervous-system) 'rest-and-digest' branch — the brake on fight-or-flight. 'Vagus nerve exercises' are simply ways to press that brake on purpose. The internet has turned this into a miracle-cure genre; the reality is more modest and more useful. A handful of techniques genuinely raise vagal activity in the moment, and practised regularly they make calm easier to reach. Here's what actually works, and what's hype."
 
 ---
+
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| What is the vagus nerve? | The main nerve of the parasympathetic "rest-and-digest" system, from the brainstem to the heart, lungs and gut |
+| How do you know an exercise works? | HRV rises and you return to calm faster after stress |
+| Best-evidenced exercise | Slow, long-exhale breathing |
+| Other options | Humming or chanting, cold water on the face, slow social contact |
+| What is mostly hype | One-move "vagus resets" that promise to cure anxiety or inflammation, most supplements and gadgets |
 
 ## What is the vagus nerve, in plain terms?
 
@@ -7319,6 +7353,16 @@ Description: Coherent breathing — slow, even breaths at about six per minute �
 
 ---
 
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| The pattern | Slow, even breaths, inhale about 5 s and exhale about 5 s, no holds |
+| Why about six a minute? | It is the cardiovascular resonance frequency (0.1 Hz), where HRV swings widest |
+| Is it six for everyone? | No, personal resonance is about 4.5–7 breaths per minute |
+| How much practice? | One or two sessions of 10–20 minutes most days |
+| Coherent vs box or 4-7-8 | Coherent is hold-free and built for HRV and daily practice; box and 4-7-8 suit acute calm or sleep |
+
 ## Section 1: Why breathe at about 6 breaths a minute?
 
 Around six breaths per minute (0.1 Hz) is the **[resonance frequency](/science/mechanisms/breathing-and-hrv)** of the cardiovascular system. Breathe there and you maximally stimulate the baroreflex — the loop that buffers blood pressure — driving large, [coherent heart-rate oscillations](/science/concepts/coherence) and shifting the balance toward the [parasympathetic](/glossary/parasympathetic-nervous-system) branch via the [vagus nerve](/glossary/vagus-nerve) (Lehrer 2003; Lehrer & Gevirtz 2014). This is the engine of [HRV biofeedback](/science/evidence/hrv-biofeedback).
@@ -7377,6 +7421,17 @@ Description: How long alcohol stays in your body, how fast it clears (~one drink
 > "‘How long does alcohol stay in your system?’ The blood answer is simpler than people hope: your liver clears alcohol at about one standard drink per hour on average — faster in some people, slower in others — and nothing you do speeds that up. Coffee, a cold shower, a big meal, ‘sweating it out’ — none of them sober you faster; they just make a drunk person a more alert drunk person. In the ONDA Biocomputer model, alcohol is a slow-draining buffer: only time empties it."
 
 ---
+
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| How fast does the body clear alcohol? | About 0.015% BAC per hour on average, close to one standard drink (14 g) per hour; the real range is roughly 0.010–0.035% per hour |
+| How long from 0.08% to zero? | About five hours |
+| Can coffee, a cold shower or food speed it up? | No. Food lowers the peak, caffeine masks drowsiness; only time clears alcohol |
+| How long is it detectable? | In urine up to about 12–24 hours; specialised EtG tests for days (detection, not intoxication) |
+| What does it do to sleep? | Less REM, more awakenings and lower overnight HRV |
+| Practical tip | Finish your last drink at least 3 hours before bed |
 
 ## Section 1: How fast does alcohol leave your body?
 
@@ -8514,6 +8569,16 @@ Description: HRV swings with time of day, posture, breathing, caffeine and your 
 
 ---
 
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| Why do readings jump? | Time of day, posture and breathing all change HRV |
+| The one rule | Same conditions every time, so only you change |
+| Most controlled reading | The overnight average |
+| Spot-reading checklist | Same time (morning), same position, before caffeine, food or exercise, breathe normally, sit still for a minute |
+| Common mistake | Slowing your breathing on purpose during the reading, which inflates HRV |
+
 ## Section 1: Why does HRV change so much from reading to reading?
 
 [Heart-rate variability](/glossary/heart-rate-variability) moves so much because it reflects moment-to-moment activity of your [autonomic nervous system](/science/concepts/autonomic-nervous-system) — not a single "balance" dial — and that activity shifts constantly. Time of day moves it — HRV follows a circadian curve. Posture moves it — lying, sitting and standing give different numbers. Your breathing moves it hardest of all — [slow breathing](/science/evidence/slow-breathing) inflates it, fast breathing deflates it. Recent caffeine, a recent meal, a recent workout, alcohol the night before, even talking or a stray stressful thought all shift the reading.
@@ -8789,6 +8854,17 @@ Description: Higher HRV means a more adaptable nervous system. The levers that a
 
 ---
 
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| Biggest single lever | Regular, sufficient sleep |
+| Fastest suppressor | Alcohol, even a couple of drinks |
+| Training | Aerobic base work raises HRV over time; training without recovery lowers it |
+| Also lower overnight HRV | Late caffeine, late meals, chronic stress |
+| What raises HRV within minutes? | Slow, paced breathing; practised regularly it can lift your baseline |
+| Is it a treatment? | No. It is a practice, not a medical treatment |
+
 ## Section 1: What is HRV?
 
 HRV is the tiny beat-to-beat variation in your pulse. Counterintuitively, *more* variation is better: it means your [parasympathetic](/glossary/parasympathetic-nervous-system) "rest" branch, carried by the [vagus nerve](/glossary/vagus-nerve), is active and your heart is responsive rather than locked into a rigid metronome. Low HRV tends to track stress, fatigue, poor sleep and under-recovery; higher HRV tracks a system with headroom.
@@ -8858,6 +8934,17 @@ Description: Your Apple Watch or app flagged a low HRV. Before you worry: one re
 > Slow down. A single low [HRV](/glossary/heart-rate-variability) reading is one of the most over-interpreted numbers in consumer health. Most of the time it means very little — and when it does mean something, the right response is boring, physiological, and entirely in your hands."
 
 ---
+
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| Does one low reading matter? | Rarely; a single value is mostly that day's noise |
+| What is the real signal? | Several low mornings below your own baseline |
+| Usual causes | Poor or short sleep, alcohol, hard training without recovery, stress that hasn't switched off, a bug coming on |
+| What to do | Protect tonight's sleep, skip the evening drink, hydrate, make training easy |
+| Fastest lever | Slow breathing |
+| Is it a diagnosis? | No. If it comes with worrying symptoms, talk to a doctor |
 
 ## Section 1: First, don't over-read a single number
 
@@ -13275,6 +13362,17 @@ Category: Biological Software
 Description: Apple Watch HRV is SDNN from short spot readings, so it often looks lower than Oura or Whoop. Why age charts don’t fit it, common causes and when to worry.
 
 A low [HRV](/science/concepts/heart-rate-variability) number on your Apple Watch is usually less alarming than it looks. Apple Watch measures a different kind of HRV than most rings and bands, it takes short readings at random moments, and one value on its own says very little. Here is how to read it.
+
+## Quick answer
+
+| Question | Short answer |
+|---|---|
+| What does Apple Watch measure? | SDNN, from readings of about a minute taken a few times a day |
+| What do Oura, Whoop and Garmin report? | RMSSD-type values averaged over sleep |
+| Can you compare Apple Watch with a ring? | No: different metric and different timing |
+| Is there an age table for Apple Watch HRV? | None we can vouch for; compare with your own weekly average |
+| Common reasons for a low reading | Timing, short sleep, alcohol, hard training, illness or stress, a loose watch |
+| When to see a doctor | Low for more than a couple of weeks with symptoms; emergency services for chest pain, fainting or severe breathlessness |
 
 ## Apple Watch measures SDNN, not RMSSD
 
